@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wishlist — 20 Octobre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- GSAP + ScrollTrigger CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div class="bg-anim" aria-hidden="true"></div>
+
+
+    <header class="topbar">
+        <div class="container">
+            <h1>Ma Wishlist — <span class="muted">20 Octobre</span></h1>
+            <div class="controls">
+                <div class="countdown" id="countdown" aria-live="polite"></div>
+
+
+                <div class="ui-group">
+                    <button id="toggleView" class="btn">Mode compact</button>
+                    <select id="sortSelect" class="select">
+                        <option value="importance_desc">Trier: Importance (desc)</option>
+                        <option value="prix_asc">Prix (asc)</option>
+                        <option value="prix_desc">Prix (desc)</option>
+                        <option value="categorie">Catégorie</option>
+                    </select>
+                    <input id="filterInput" class="input" placeholder="Filtrer par nom ou catégorie..." />
+                    <label class="small">Par ligne
+                        <select id="perRow" class="select small">
+                            <option value="5">5</option>
+                            <option value="2">2</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <section id="gridWrap" class="grid-wrap large">
+            <!-- Rows & cards injected here -->
+        </section>
+
+
+        <footer class="foot muted">Site local · Exécute via un simple serveur HTTP (ex:
+            <code>python -m http.server</code>)</footer>
+    </main>
+<div style="height: 700px;"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+<a

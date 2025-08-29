@@ -1,0 +1,155 @@
+[
+  {
+    "nom": "Raspberry Pi",
+    "importance": "Haute",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 45000,
+    "chemin_image_rel": "images/Raspberry Pi 4 Pinout, Specifications and Applications.jpg",
+    "id": "g1"
+  },
+  {
+    "nom": "Triple ecran pc Portable",
+    "importance": "Moyen",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 90000,
+    "chemin_image_rel": "images/TripleecranpcPortable.jpg",
+    "id": "g3"
+  },
+  {
+    "nom": "SSD 500Go ou 1To",
+    "importance": "Moyen",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 30000,
+    "chemin_image_rel": "images/Zheino mSATA SSD 256GB M3 Internal Mini SATA SSD Drive 3D Nand Flash Solid State Drive for Mini PC Notebooks Tablets PC.jpg",
+    "id": "g3"
+  },
+  {
+    "nom": "SSD 500Go ou 1To",
+    "importance": "Moyen",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 30000,
+    "chemin_image_rel": "images/Zheino mSATA SSD 256GB M3 Internal Mini SATA SSD Drive 3D Nand Flash Solid State Drive for Mini PC Notebooks Tablets PC.jpg",
+    "id": "g4"
+  },
+  {
+    "nom": "Barrette de 8Go de RAM",
+    "importance": "Haute",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 150000,
+    "chemin_image_rel": "images/Barrette de ram 8 giga.jpg",
+    "id": "g5"
+  },
+  {
+    "nom": "Carte graphique",
+    "importance": "Faible",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/MLLSE GT 610 2GB carte graphique GDDR3 64Bit DVI VGA PCI-E 2_0 Geforce GPU Gt 610 carte vidéo De jeu.jpg",
+    "id": "g6"
+  },
+  {
+    "nom": "Clavier mecanique",
+    "importance": "Moyen",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 20000,
+    "chemin_image_rel": "images/3267be53-6dd1-424c-8577-50f2f46f4566.jpg",
+    "id": "g7"
+  },
+  {
+    "nom": "Souri",
+    "importance": "Moyen",
+    "categorie": "informatique",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/Souris Gamer, EKSA Souris Gaming Filaire 90 g, Bouton Sniper pour Ralentir à 200 DPI, 12000 D___.jpg",
+    "id": "g8"
+  },
+  {
+    "nom": "skateboard",
+    "importance": "Faible",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/4dd6c1ed-b618-4685-b762-a661ea51a500.jpg",
+    "id": "g9"
+  },
+  {
+    "nom": "Abomemen Adoo",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 108000,
+    "chemin_image_rel": "images/auto_backup_odoo _ Odoo Apps Store.jpg",
+    "id": "g11"
+  },
+  {
+    "nom": "abonnement annuel AWS",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/AWS Certification Training in Vizag with Placement.jpg",
+    "id": "g12"
+  },
+  {
+    "nom": "abonnement annuel Hostinger",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/Recommended Tools - TalkBitz.jpg",
+    "id": "g13"
+  },
+  {
+    "nom": "ASUS ROG Zephyrus",
+    "importance": "Haute",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/ASUS ROG Zephyrus G16 GU605MV Ultra 9 185H RTX4060 16G 1T 16_ OLED.jpg",
+    "id": "g14"
+  },
+  {
+    "nom": "2500000",
+    "importance": "Haute",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 2500000,
+    "chemin_image_rel": "images/87af87a3-d993-4e4c-a5e0-54560282c329.jpg",
+    "id": "g15"
+  },
+  {
+    "nom": "Sneacker",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/d7e8b5f4-c3b1-4c7c-a553-08ff40c5c609.jpg",
+    "id": "g16"
+  },
+  {
+    "nom": "CONTAINER",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 100000,
+    "chemin_image_rel": "images/CONTAINER FRIGORIFIQUE 20'.jpg",
+    "id": "g17"
+  },
+  {
+    "nom": "Afro samurai",
+    "importance": "Moyen",
+    "categorie": "",
+    "lien_produit": "",
+    "prix_fcfa": 0,
+    "chemin_image_rel": "images/Samurai Sword Tachi Functional Afro Anime Replica….jpg",
+    "id": "g17"
+  }
+]
